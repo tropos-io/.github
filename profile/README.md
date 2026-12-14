@@ -6,6 +6,10 @@ Welcome to Tropos. We’re an independent data and AI consultancy based in Antwe
 
 **[Talk to our team](https://www.tropos.io/contact)** · [Explore our work](https://www.tropos.io/case-studies) · [Meet Tropos](https://www.tropos.io/company)
 
+## Technology partners
+
+![Snowflake, dbt Labs, Fivetran, AWS, Anthropic and Microsoft Azure](assets/partners.png)
+
 ## Our work in three questions
 
 **[How much working capital is tied up in inventory across our plants?](https://www.tropos.io/cases/optimizing-global-inventory-management-with-data-analytics)**

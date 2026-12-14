@@ -6,6 +6,10 @@ We’re a team of data and AI specialists in Antwerp, Belgium. We build data pla
 
 **[See our work](profile/README.md)** · [Get in touch](https://www.tropos.io/contact) · [Join Tropos](https://tropos.recruitee.com/)
 
+## Technology partners
+
+![Snowflake, dbt Labs, Fivetran, AWS, Anthropic and Microsoft Azure](profile/assets/partners.png)
+
 ## Working with a Tropos project?
 
 Start with its README. If you need a hand, choose the route that fits your question.
