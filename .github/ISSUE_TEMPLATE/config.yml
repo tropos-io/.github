@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security or data exposure
+    url: https://github.com/tropos-io/.github/blob/main/SECURITY.md
+    about: Find a private reporting channel before sharing details.
+  - name: Support and service incidents
+    url: https://github.com/tropos-io/.github/blob/main/SUPPORT.md
+    about: Find the appropriate project or client support route.

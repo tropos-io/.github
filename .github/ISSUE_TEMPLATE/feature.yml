@@ -1,0 +1,17 @@
+name: Feature request
+description: Describe the outcome and how to verify it.
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: Problem and impact
+      description: Who encounters this problem and how do they handle it today? Use a generic example.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Acceptance criteria
+      description: What observable result would resolve the problem?
+    validations:
+      required: true
