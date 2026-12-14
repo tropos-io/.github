@@ -30,6 +30,5 @@ jobs:
       - name: Verify public destinations
         if: github.event_name != 'pull_request'
         run: |
-          for url in https://www.tropos.io/ https://www.tropos.io/contact https://legal.tropos.io/; do
-            curl --fail --silent --show-error --location --max-time 25 --retry 2 --proto '=https' --output /dev/null "$url"
-          done
+          grep -hoE 'https://(www\.tropos\.io|legal\.tropos\.io|tropos\.recruitee\.com)/[^ )]*' README.md profile/README.md \
+            | sort -u | xargs -P 4 -n 1 curl --fail --silent --show-error --location --max-time 25 --retry 2 --proto '=https' --output /dev/null

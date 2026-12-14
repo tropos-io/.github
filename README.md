@@ -1,18 +1,29 @@
-# Tropos on GitHub
+![Tropos](profile/assets/tropos.svg)
 
-[View the public profile](profile/README.md) · [Get help](SUPPORT.md) · [Report a security concern](SECURITY.md)
+# Welcome to Tropos on GitHub
 
-This repository publishes the Tropos organisation profile and provides community guidelines for projects without their own equivalents.
+We’re a team of data and AI specialists in Antwerp, Belgium. We build data platforms, analytics products and applied AI systems alongside the people who will use and maintain them.
 
-| Change | Edit |
+**[See our work](profile/README.md)** · [Get in touch](https://www.tropos.io/contact) · [Join Tropos](https://tropos.recruitee.com/)
+
+## Working with a Tropos project?
+
+Start with its README. If you need a hand, choose the route that fits your question.
+
+| I want to… | Where to start |
 | --- | --- |
-| Organisation overview and branding | [Profile](profile/README.md) and [wordmark](profile/assets/tropos.svg) |
-| Participation and review | [Contribution guide](CONTRIBUTING.md) and [code of conduct](CODE_OF_CONDUCT.md) |
-| Request and change forms | [Issue templates](.github/ISSUE_TEMPLATE) and [pull request template](.github/pull_request_template.md) |
-| Documentation checks | [Quality workflow](.github/workflows/quality.yml) |
+| Get help with a project or service | [Find the right support channel](SUPPORT.md) |
+| Report a vulnerability or exposed data | [Report it privately](SECURITY.md) |
+| Suggest a change or submit a pull request | [Read the contribution guide](CONTRIBUTING.md) |
+| Raise a concern about participation | [Read our code of conduct](CODE_OF_CONDUCT.md) |
 
-## Maintaining the defaults
+<details>
+<summary>For maintainers · How this repository works</summary>
 
-A repository’s own guidance takes precedence. A local issue template or chooser configuration replaces the entire set of default issue templates. Keep shared links public and usable from other repositories.
+This repository publishes our [organisation profile](profile/README.md) and provides default guidance for Tropos projects. Each project’s local guidance takes precedence.
 
-Changes here can affect many projects. Open a pull request against `main`, check the rendered profile and obtain one independent approval. Keep the public profile free of client information and internal links.
+- **Public profile** — Update the [profile copy](profile/README.md) and [brand artwork](profile/assets/tropos.svg) together when the brand changes.
+- **Community defaults** — Review the [issue forms](.github/ISSUE_TEMPLATE) and [pull request template](.github/pull_request_template.md) from a contributor’s perspective. A project with its own issue forms or chooser configuration replaces the entire default set.
+- **Publication** — Open a pull request against `main`. Check the rendered pages, review the [documentation checks](.github/workflows/quality.yml) and obtain one independent approval. Publish only information cleared for public use.
+
+</details>
